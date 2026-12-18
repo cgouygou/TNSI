@@ -28,6 +28,9 @@
 [Sujet Métropole 2026 - J2 :material-download:](data/26-NSIJ2ME1.pdf){.center .md-button }
 </span>
 
+**ANNALES:** [tous les sujets + épreuve pratique](https://pixees.fr/informatiquelycee/term/)
+
+
 ## Épreuve pratique
 
 
